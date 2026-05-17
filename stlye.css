@@ -1,0 +1,102 @@
+:root{
+    --main-color:  #f2f2f2;
+    --sedan-color:  #E28525;
+    --suv-color: #016972;
+    --luxury-color: #00403F;
+}
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: var(--main-color);
+}
+
+.card-container{
+    display: flex;
+    height: 35rem;
+}
+
+img{
+    padding-inline-start: calc(2.5rem);
+    padding-block-start: calc(4rem);
+}
+
+h1{
+    text-transform: uppercase;
+    color: var(--main-color);
+    padding-inline-start: calc(2.5rem);
+    font-family: "Big Shoulders", sans-serif;
+    font-size: 2.4rem;
+    font-weight: 400;
+}
+
+h2{
+    color: var(--main-color);
+    padding-inline-start: calc(2.5rem);
+    font-family: "Lexend Deca", sans-serif;
+    font-size: 1rem;
+    font-weight: 200;
+    max-width: 10.3rem;
+    line-height: calc(1.5rem);
+    line-break: calc(1.5rem);
+}
+
+button{
+    border: none;
+    border-radius: calc(5rem);
+    padding: calc(1rem);
+    width: calc(10rem);
+    margin-inline-start: calc(2.5rem);
+    margin-block-start: calc(7rem);
+    cursor: pointer;
+    font-family: "Lexend Deca", sans-serif;
+}
+
+.sedan-learn-more{
+    color: var(--sedan-color);
+}
+
+.suvs-learn-more{
+    color: var(--suv-color);
+}
+
+.luxury-learn-more{
+    color: var(--luxury-color);
+}
+
+.sedan-learn-more:hover{
+    background-color: var(--sedan-color);
+    border: calc(0.15rem) solid var(--main-color);
+    color: var(--main-color);
+}
+.suvs-learn-more:hover{
+    background-color: var(--suv-color);
+    border: calc(0.15rem) solid var(--main-color);
+    color: var(--main-color);
+}
+.luxury-learn-more:hover{
+    background-color: var(--luxury-color);
+    border: calc(0.15rem) solid var(--main-color);
+    color: var(--main-color);
+}
+.sedan-box{
+    background-color: var(--sedan-color);
+    border-radius: 0.5rem 0 0 0.5rem;
+    width: 20rem;
+}
+
+
+.suvs-box{
+    background-color: var(--suv-color);
+    width: 20rem;
+}
+
+.luxury-box{
+    background-color: var(--luxury-color);
+    border-radius:0 0.5rem 0.5rem 0;
+    width: 20rem;
+}
